@@ -3,3 +3,6 @@
 
 [2. 예치한 이더리움을 담보로 쓰지 않는 문제](https://github.com/LTaeng/Lending/wiki/2.-%EC%98%88%EC%B9%98%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%EC%9D%84-%EB%8B%B4%EB%B3%B4%EB%A1%9C-%EC%93%B0%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C-(Jp1n9))
 
+[3. 이더리움을 회수할 수 없는 문제](https://github.com/LTaeng/Lending/wiki/3.-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%EC%9D%84-%ED%9A%8C%EC%88%98%ED%95%A0-%EC%88%98-%EC%97%86%EB%8A%94-%EB%AC%B8%EC%A0%9C-(Jp1n9))
+
+
