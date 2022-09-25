@@ -8,5 +8,11 @@
 
 # [procfs-web3](https://github.com/procfs-web3/practice_lending)
 
+[1. 청산이 안되는 문제](https://github.com/LTaeng/Lending/wiki/1.-%EC%B2%AD%EC%82%B0%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-(procfs-web3))
+
+[2. 유동성 변동이 없지만 예금 이자가 있는 문제](https://github.com/LTaeng/Lending/wiki/2.-%EC%9C%A0%EB%8F%99%EC%84%B1-%EB%B3%80%EB%8F%99%EC%9D%B4-%EC%97%86%EC%A7%80%EB%A7%8C-%EC%98%88%EA%B8%88-%EC%9D%B4%EC%9E%90%EA%B0%80-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-(procfs-web3))
+
+
+
 
 
