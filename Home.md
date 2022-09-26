@@ -22,6 +22,9 @@
 
 # [dreamwooz3k](https://github.com/dreamwooz3k/lending_protocol)
 
+[1. 이더리움 반환 불가 문제](https://github.com/LTaeng/Lending/wiki/1.-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-%EB%B0%98%ED%99%98-%EB%B6%88%EA%B0%80-%EB%AC%B8%EC%A0%9C-(dreamwooz3k))
+
+[2. 이자 없이 돈을 빌릴 수 있는 문제](https://github.com/LTaeng/Lending/wiki/2.-%EC%9D%B4%EC%9E%90-%EC%97%86%EC%9D%B4-%EB%8F%88%EC%9D%84-%EB%B9%8C%EB%A6%B4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-(dreamwooz3k))
 
 
 
