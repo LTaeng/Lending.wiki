@@ -29,12 +29,12 @@
 [3. 이자 소득보다 더 많은 수익을 주는 문제](https://github.com/LTaeng/Lending/wiki/3.-%EC%9D%B4%EC%9E%90-%EC%86%8C%EB%93%9D%EB%B3%B4%EB%8B%A4-%EB%8D%94-%EB%A7%8E%EC%9D%80-%EC%88%98%EC%9D%B5%EC%9D%84-%EC%A3%BC%EB%8A%94-%EB%AC%B8%EC%A0%9C-(dreamwooz3k))
 
 
-# [rkdnd](https://github.com/rkdnd/DEX)
+# [rkdnd](https://github.com/rkdnd/lending)
 
 
 
 
-# [dh-yunjin](https://github.com/dh-yunjin/practice_DeFi/tree/main/DEX)
+# [dh-yunjin](https://github.com/dh-yunjin/practice_DeFi/tree/main/Lending)
 
 
 
